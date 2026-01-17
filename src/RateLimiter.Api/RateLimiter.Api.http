@@ -1,0 +1,8 @@
+@RateLimiter.Api_HostAddress = http://localhost:5000
+
+POST {{RateLimiter.Api_HostAddress}}/check
+Content-Type: application/json
+
+{
+  "subjectId": "user-123"
+}

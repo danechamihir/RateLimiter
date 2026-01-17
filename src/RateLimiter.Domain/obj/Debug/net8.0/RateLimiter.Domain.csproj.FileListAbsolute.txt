@@ -1,0 +1,11 @@
+C:\Mihir\src\RateLimiter.Domain\bin\Debug\net8.0\RateLimiter.Domain.deps.json
+C:\Mihir\src\RateLimiter.Domain\bin\Debug\net8.0\RateLimiter.Domain.dll
+C:\Mihir\src\RateLimiter.Domain\bin\Debug\net8.0\RateLimiter.Domain.pdb
+C:\Mihir\src\RateLimiter.Domain\obj\Debug\net8.0\RateLimiter.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Mihir\src\RateLimiter.Domain\obj\Debug\net8.0\RateLimiter.Domain.AssemblyInfoInputs.cache
+C:\Mihir\src\RateLimiter.Domain\obj\Debug\net8.0\RateLimiter.Domain.AssemblyInfo.cs
+C:\Mihir\src\RateLimiter.Domain\obj\Debug\net8.0\RateLimiter.Domain.csproj.CoreCompileInputs.cache
+C:\Mihir\src\RateLimiter.Domain\obj\Debug\net8.0\RateLimiter.Domain.dll
+C:\Mihir\src\RateLimiter.Domain\obj\Debug\net8.0\refint\RateLimiter.Domain.dll
+C:\Mihir\src\RateLimiter.Domain\obj\Debug\net8.0\RateLimiter.Domain.pdb
+C:\Mihir\src\RateLimiter.Domain\obj\Debug\net8.0\ref\RateLimiter.Domain.dll

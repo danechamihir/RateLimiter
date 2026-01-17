@@ -1,0 +1,17 @@
+C:\Mihir\src\RateLimiter.Infrastructure\obj\Debug\net8.0\RateLimiter.Infrastructure.csproj.AssemblyReference.cache
+C:\Mihir\src\RateLimiter.Infrastructure\obj\Debug\net8.0\RateLimiter.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Mihir\src\RateLimiter.Infrastructure\obj\Debug\net8.0\RateLimiter.Infrastructure.AssemblyInfoInputs.cache
+C:\Mihir\src\RateLimiter.Infrastructure\obj\Debug\net8.0\RateLimiter.Infrastructure.AssemblyInfo.cs
+C:\Mihir\src\RateLimiter.Infrastructure\obj\Debug\net8.0\RateLimiter.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Mihir\src\RateLimiter.Infrastructure\bin\Debug\net8.0\RateLimiter.Infrastructure.deps.json
+C:\Mihir\src\RateLimiter.Infrastructure\bin\Debug\net8.0\RateLimiter.Infrastructure.dll
+C:\Mihir\src\RateLimiter.Infrastructure\bin\Debug\net8.0\RateLimiter.Infrastructure.pdb
+C:\Mihir\src\RateLimiter.Infrastructure\bin\Debug\net8.0\RateLimiter.Application.dll
+C:\Mihir\src\RateLimiter.Infrastructure\bin\Debug\net8.0\RateLimiter.Domain.dll
+C:\Mihir\src\RateLimiter.Infrastructure\bin\Debug\net8.0\RateLimiter.Application.pdb
+C:\Mihir\src\RateLimiter.Infrastructure\bin\Debug\net8.0\RateLimiter.Domain.pdb
+C:\Mihir\src\RateLimiter.Infrastructure\obj\Debug\net8.0\RateLimi.81BF49DA.Up2Date
+C:\Mihir\src\RateLimiter.Infrastructure\obj\Debug\net8.0\RateLimiter.Infrastructure.dll
+C:\Mihir\src\RateLimiter.Infrastructure\obj\Debug\net8.0\refint\RateLimiter.Infrastructure.dll
+C:\Mihir\src\RateLimiter.Infrastructure\obj\Debug\net8.0\RateLimiter.Infrastructure.pdb
+C:\Mihir\src\RateLimiter.Infrastructure\obj\Debug\net8.0\ref\RateLimiter.Infrastructure.dll
